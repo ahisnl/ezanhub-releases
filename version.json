@@ -1,18 +1,18 @@
 {
-  "build_date": "2026-11-10",
+  "build_date": "2026-12-24",
   "changelog": [
-    "Schermbeveiliging met foto’s of het vers van de dag; sluit 20 minuten voor elk gebed",
-    "Vers van de dag op het startscherm in alle vijf talen",
-    "Tijdzone van het apparaat volgt de gebedslocatie",
-    "Juiste aftelling en ezan wanneer yatsı na middernacht valt",
-    "Gebedstijden opnieuw ophalen na een mislukte download en zichtbaar zonder internet",
-    "Rustigere aftelling en minder belasting van de processor"
+    "Koranspeler: tekst, vertaling en het woord dat klinkt, ook te bedienen vanaf uw telefoon",
+    "Rustig menu op één pagina; het uiterlijk kiest u op uw telefoon",
+    "31 ontwerpen van de ezanHub Circle, met vier vormen voor de gebedstijden en een klokrand",
+    "Nieuwe beelden bij de ezan en meer soorten screensavers",
+    "Herinneringen voor het gebed, een wekelijkse herstart en een schoonmaakstand",
+    "Komt u van 2.3: koppel het scherm aan de ezanHub-app op uw telefoon (Instellingen)"
   ],
-  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v2.3.0/ezanhub_2.3.0.tar.gz",
+  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.1.0/ezanhub_3.1.0.tar.gz",
   "minimum_glibc": "2.34",
   "pilot_only": false,
   "platform": "linux-arm64",
   "release_status": "stable",
-  "sha256": "d34b8921f190468a092df5e18b1d1ffee9ba58e57461a3e51ccde3fd2c7e4263",
-  "version": "2.3.0"
+  "sha256": "877fb8f247ef3fc5e1ed7414a785af553bac2f7af7fe8869b7cd4c9be27b4571",
+  "version": "3.1.0"
 }
