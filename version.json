@@ -1,18 +1,20 @@
 {
   "build_date": "2026-12-24",
   "changelog": [
-    "Koranspeler: tekst, vertaling en het woord dat klinkt, ook te bedienen vanaf uw telefoon",
-    "Rustig menu op één pagina; het uiterlijk kiest u op uw telefoon",
-    "31 ontwerpen van de ezanHub Circle, met vier vormen voor de gebedstijden en een klokrand",
-    "Nieuwe beelden bij de ezan en meer soorten screensavers",
-    "Herinneringen voor het gebed, een wekelijkse herstart en een schoonmaakstand",
+    "Elke wijzerplaat heeft nu de keuzes van de ezanHub Circle, in de app op uw telefoon: kleur, kerahat-weergave, ezanovergang, wijzers en seconden",
+    "De klassieke indeling is terug op volle grootte: een grote klok met daaronder groot het volgende gebed, de resterende tijd en de voortgangsbalk",
+    "De digitale klok kan ook op één regel staan: 21:05",
+    "Koran door elkaar: elke soera komt één keer langs voordat de volgorde opnieuw begint",
+    "Valt het downloaden van een update stil, dan gaat het verder waar het was gebleven",
+    "De tablet herstelt een trage wifi-verbinding zelf",
+    "De app laat zien voor hoeveel dagen de tablet gebedstijden heeft",
     "Komt u van 2.3: koppel het scherm aan de ezanHub-app op uw telefoon (Instellingen)"
   ],
-  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.1.0/ezanhub_3.1.0.tar.gz",
+  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.2.0/ezanhub_3.2.0.tar.gz",
   "minimum_glibc": "2.34",
   "pilot_only": false,
   "platform": "linux-arm64",
   "release_status": "stable",
-  "sha256": "877fb8f247ef3fc5e1ed7414a785af553bac2f7af7fe8869b7cd4c9be27b4571",
-  "version": "3.1.0"
+  "sha256": "205e514e78f8e89921d7678ce06ff4f9ab7e1f278bbfa73392c53eafc7809428",
+  "version": "3.2.0"
 }
