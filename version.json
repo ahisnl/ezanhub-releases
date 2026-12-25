@@ -1,17 +1,17 @@
 {
-  "build_date": "2026-12-24",
+  "build_date": "2026-12-25",
   "changelog": [
-    "De ezan komt in beeld op 22 nieuwe manieren, gemaakt voor dit brede scherm: kies er een in de app op uw telefoon",
-    "Een digitale klok toont kerahat op negen nieuwe manieren: een rode rand om het scherm, een pil, rode cijfers en meer",
-    "De woorden op de ezanschermen staan niet meer te hoog",
-    "Van een afstand vraagt u in de app op uw telefoon een foto van het scherm op (alleen de beheerder)",
-    "Komt u van 2.3: koppel het scherm aan de ezanHub-app op uw telefoon (Instellingen)"
+    "De tablet uitzetten kan nu via Instellingen. Haal de stekker er pas uit als het scherm zwart is",
+    "Bijwerken kan ook van een afstand, vanuit de app op uw telefoon",
+    "Wifi heet nu Verbinding: kabel en wifi staan bij elkaar",
+    "Valt de stroom uit tijdens het bijwerken, dan kunt u daarna gewoon opnieuw bijwerken",
+    "De app is kleiner en gebruikt minder geheugen"
   ],
-  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.3.0/ezanhub_3.3.0.tar.gz",
+  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.4.0/ezanhub_3.4.0.tar.gz",
   "minimum_glibc": "2.34",
   "pilot_only": false,
   "platform": "linux-arm64",
   "release_status": "stable",
-  "sha256": "827cb8f5dc6ae6366d1fd0ea2a221cf8a18ea237c0f73f4538baff83160bc5d5",
-  "version": "3.3.0"
+  "sha256": "327d3e03f7e88882688543aa034519175c2c08de1fbadf55a66b2e6e14afaa3b",
+  "version": "3.4.0"
 }
