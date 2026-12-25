@@ -1,20 +1,17 @@
 {
   "build_date": "2026-12-24",
   "changelog": [
-    "Elke wijzerplaat heeft nu de keuzes van de ezanHub Circle, in de app op uw telefoon: kleur, kerahat-weergave, ezanovergang, wijzers en seconden",
-    "De klassieke indeling is terug op volle grootte: een grote klok met daaronder groot het volgende gebed, de resterende tijd en de voortgangsbalk",
-    "De digitale klok kan ook op één regel staan: 21:05",
-    "Koran door elkaar: elke soera komt één keer langs voordat de volgorde opnieuw begint",
-    "Valt het downloaden van een update stil, dan gaat het verder waar het was gebleven",
-    "De tablet herstelt een trage wifi-verbinding zelf",
-    "De app laat zien voor hoeveel dagen de tablet gebedstijden heeft",
+    "De ezan komt in beeld op 22 nieuwe manieren, gemaakt voor dit brede scherm: kies er een in de app op uw telefoon",
+    "Een digitale klok toont kerahat op negen nieuwe manieren: een rode rand om het scherm, een pil, rode cijfers en meer",
+    "De woorden op de ezanschermen staan niet meer te hoog",
+    "Van een afstand vraagt u in de app op uw telefoon een foto van het scherm op (alleen de beheerder)",
     "Komt u van 2.3: koppel het scherm aan de ezanHub-app op uw telefoon (Instellingen)"
   ],
-  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.2.0/ezanhub_3.2.0.tar.gz",
+  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.3.0/ezanhub_3.3.0.tar.gz",
   "minimum_glibc": "2.34",
   "pilot_only": false,
   "platform": "linux-arm64",
   "release_status": "stable",
-  "sha256": "205e514e78f8e89921d7678ce06ff4f9ab7e1f278bbfa73392c53eafc7809428",
-  "version": "3.2.0"
+  "sha256": "827cb8f5dc6ae6366d1fd0ea2a221cf8a18ea237c0f73f4538baff83160bc5d5",
+  "version": "3.3.0"
 }
