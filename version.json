@@ -1,17 +1,20 @@
 {
   "build_date": "2026-12-25",
   "changelog": [
-    "De tablet uitzetten kan nu via Instellingen. Haal de stekker er pas uit als het scherm zwart is",
-    "Bijwerken kan ook van een afstand, vanuit de app op uw telefoon",
-    "Wifi heet nu Verbinding: kabel en wifi staan bij elkaar",
-    "Valt de stroom uit tijdens het bijwerken, dan kunt u daarna gewoon opnieuw bijwerken",
-    "De app is kleiner en gebruikt minder geheugen"
+    "Uitproberen vanuit de app toont nu ook kerahat, het ezanscherm en de avondkleuren, op elk moment en zonder geluid",
+    "Kerahat telt niet meer af als de tijd tot het volgende gebed al op het scherm staat",
+    "Tijdens kerahat werkt aanraken weer bij elk uiterlijk",
+    "Het volgende gebed krijgt in de tijdenlijst geen eigen kleur meer; in de app zet u die weer aan",
+    "De wifi komt na een storing vanzelf terug, ook als de router de tablet eerst weigert",
+    "Bij elk wifi-netwerk kiest u nu zelf 2.4 GHz, 5 GHz of Automatisch. Automatisch begint met 2.4 GHz, dat verder reikt",
+    "Wifi-netwerken met letters als ş, ü of é in de naam werken nu ook",
+    "De wifi-instellingen op de tablet openen meteen, zonder QR-code"
   ],
-  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.4.0/ezanhub_3.4.0.tar.gz",
+  "download_url": "https://github.com/ahisnl/ezanhub-releases/releases/download/v3.4.1/ezanhub_3.4.1.tar.gz",
   "minimum_glibc": "2.34",
   "pilot_only": false,
   "platform": "linux-arm64",
   "release_status": "stable",
-  "sha256": "327d3e03f7e88882688543aa034519175c2c08de1fbadf55a66b2e6e14afaa3b",
-  "version": "3.4.0"
+  "sha256": "b289d3c4afbf89a1c148e398ef6b791dcf3f7ddaa268e3481bfcb0c543852c15",
+  "version": "3.4.1"
 }
